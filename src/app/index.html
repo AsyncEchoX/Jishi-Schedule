@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>吉时课表</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="bar wrap">
+<svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#087c70"/><path d="M9 12l10 3v16L9 27zm22 3-10 3v13l10-4" fill="white"/><circle cx="26" cy="10" r="4" fill="#ffce68"/></svg>
+<b class="brand">吉时课表</b><span id="badge"></span>
+<div class="spacer"></div><button class="primary" id="import" data-icon="download">导入课表</button><button class="square" id="settings" title="课表设置" aria-label="课表设置" data-icon="gear"></button>
+</div></header>
+<main class="wrap">
+<section class="toolbar">
+<div><div id="term"></div><h1 id="title"></h1></div>
+<div class="switch"><button id="prev" title="上一周" aria-label="上一周" data-icon="left"></button><button id="current">本周</button><button id="next" title="下一周" aria-label="下一周" data-icon="right"></button></div>
+<div class="spacer"></div>
+<div class="views"><button id="weekly" data-icon="grid">周课表</button><button id="daily" data-icon="list">日程</button></div>
+<button id="add" class="square" title="添加课程" aria-label="添加课程" data-icon="add"></button>
+</section>
+<div id="layout"><section id="schedule"><div id="days"></div><div id="sheet"></div></section>
+<aside><section class="hero">
+<svg viewBox="0 0 320 135" preserveAspectRatio="none" aria-hidden="true">
+<circle cx="256" cy="47" r="28" fill="#ffda89"/>
+<g fill="none" stroke="#528f84" stroke-width="1.6" stroke-linecap="round"><path d="M179 43q6-1 10 4 1-7 8-9M205 22q5 0 7 3 2-5 6-6"/></g>
+<path fill="#a7d8c9" d="M0 95Q45 56 100 82T205 76T320 75V135H0"/>
+<path fill="#79bbae" d="M0 81Q58 110 128 90T247 97T320 65V135H0"/>
+<g fill="#faf6e7"><path d="M65 92h175v36H65zM135 60h37v64h-37zM141 44h25v20h-25z"/></g>
+<g fill="#266b64"><path d="M54 93l16-9h64v9zm118-9h65l13 9h-78zM130 62l7-6h33l7 6zm7-16l16-13 17 13zM153 24h1v13h-1z"/>
+<path stroke="#47867c" stroke-width="13" stroke-dasharray="4 5" d="M73 104h56m49 0h57M73 120h56m49 0h57"/>
+<path d="M143 124v-20a10 10 0 0120 0v20z"/><circle cx="153" cy="78" r="10"/></g>
+<circle cx="153" cy="78" r="8" fill="#fff9dc"/><path d="M153 72v6l4 2" stroke="#266b64" stroke-width="1.5" fill="none"/>
+<g fill="#398776"><path d="M0 128V99Q18 66 32 91Q62 41 81 107Q104 81 122 128M224 128Q229 96 253 106Q264 53 295 92Q311 66 320 82V128"/></g>
+<path fill="#17665f" d="M0 110Q26 93 54 115Q68 102 94 117L151 123Q189 115 238 118Q270 90 290 106Q310 99 320 102V135H0"/>
+<path fill="#e1ecd3" d="M149 122h9l24 13h-61z"/>
+</svg>
+<div id="today"></div></section><section class="panel" id="agenda"></section></aside></div>
+<footer id="foot"></footer>
+</main>
+<div id="shade" hidden><section id="modal" role="dialog" aria-modal="true" aria-labelledby="heading"></section></div><div id="toast" role="status" hidden></div>
+<script src="main.js"></script>
+</body></html>

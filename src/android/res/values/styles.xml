@@ -1,0 +1,8 @@
+<resources>
+<style name="ThemeJishi" parent="@android:style/Theme.Material.Light.NoActionBar">
+  <item name="android:fontFamily">sans</item>
+  <item name="android:windowLightStatusBar">true</item>
+  <item name="android:statusBarColor">#FFFFFF</item>
+  <item name="android:navigationBarColor">#17383b</item>
+  <item name="android:colorAccent">#08796d</item>
+</style></resources>

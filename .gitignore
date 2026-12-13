@@ -1,0 +1,36 @@
+# Generated SDKs, test output and distribution archives
+/.build/
+/dist/
+*.apk
+*.aab
+*.idsig
+*.zip
+*.exe
+*.dll
+*.class
+*.dex
+*.log
+
+# Local signing and configuration
+/.signing/
+*.p12
+*.pfx
+*.pass
+*.keystore
+*.jks
+*.pem
+*.key
+local.properties
+.env
+.env.*
+
+# Local tools and user data
+__pycache__/
+*.pyc
+.idea/
+.vs/
+.vscode/
+node_modules/
+*.WebView2/
+Thumbs.db
+.DS_Store
