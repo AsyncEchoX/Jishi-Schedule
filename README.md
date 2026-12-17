@@ -43,7 +43,7 @@
 在 PowerShell 中克隆仓库并进入根目录。构建 Android 时请确保可以直接运行 `java`、`javac` 和 `keytool`。
 
 ```powershell
-git clone https://github.com/jcp05204-sudo/Jishi-Schedule.git
+git clone https://github.com/AsyncEchoX/Jishi-Schedule.git
 cd Jishi-Schedule
 python -X utf8 src/build.py all
 ```
@@ -85,7 +85,7 @@ Windows 在本机 WebView2 配置中保存课表，Android 使用应用私有的
 
 **如何反馈导入问题？**
 
-在 [Issues](https://github.com/jcp05204-sudo/Jishi-Schedule/issues) 说明系统版本、所选入口、复现步骤和脱敏后的错误提示。请勿附上学号、密码、验证码、Cookie、完整登录跳转地址或个人课表备份。
+在 [Issues](https://github.com/AsyncEchoX/Jishi-Schedule/issues) 说明系统版本、所选入口、复现步骤和脱敏后的错误提示。请勿附上学号、密码、验证码、Cookie、完整登录跳转地址或个人课表备份。
 
 ## 代码导航
 
